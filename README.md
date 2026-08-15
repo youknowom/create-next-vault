@@ -1,3 +1,5 @@
+
+
 <h1 align="center">⚡ create-next-vault</h1>
 
 <p align="center">
@@ -123,14 +125,13 @@ $ npx create-next-vault my-awesome-app
 
 🚀 Creating Next.js project...
 ✅ Next.js project created.
-🎨 Installing Tailwind CSS...
-✅ TailwindCSS installed.
 🧩 Installing extra dependencies...
 ✅ Extra dependencies installed.
 🧱 Setting up shadcn/ui...
-✅ shadcn/ui initialized.
+🧱 shadcn/ui configured successfully.
+   💡 Tip: Run 'npx shadcn@latest add [component]' to add components
 🪄 Initializing git...
-✅ Git repository initialized.
+🪄 Git repository initialized.
 
 ✅  Project "my-awesome-app" created successfully!
 
